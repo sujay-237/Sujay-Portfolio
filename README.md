@@ -1,76 +1,23 @@
-# Sujay Lokhande
+# Sujay Lokhande — Portfolio (v7 · Imperial Jade & Champagne Gold)
 
-A cinematic personal site for **Sujay Lokhande**, an AI and cybersecurity student building practical projects with Python, C++, secure systems thinking, and fast hackathon execution.
+> *Mapping the Shadows So the System Stays Lit.*
 
-Built with **React + TypeScript + Vite + Tailwind CSS + Framer Motion** and ready for deployment on **Vercel**.
+Rebuilt from scratch with **React 18 + TypeScript + Vite + Tailwind CSS + Framer Motion** featuring a rich dual **Light (*Warm Silk Ivory & Imperial Jade*)** and **Dark (*Velvet Obsidian & Luminous Jade*)** luxury-tech palette, a living scroll-reactive global background canvas, prominent portrait framing, a rich multi-paragraph story, and clean, zero-clash scroll choreography.
 
-## Stack
+## Key Features
 
-- React 18 / TypeScript
-- Vite
-- Tailwind CSS
-- Framer Motion
-- Lucide React
-- Kanit from Google Fonts
+- **Living Global Background (`AmbientFieldCanvas.tsx`):** Fixed 60fps HTML5 Canvas rendering 3D-depth parallax nodes, mouse-tracking atmospheric light bloom, drifting jade/champagne aurora orbs, and subtle grain behind every section.
+- **Hero Stage (`HeroStage.tsx` + `ScrambleText.tsx`):** Cryptographic cipher-decode subtitle, staggered display reveal, subtle exit parallax (zero section collisions), and a large, crystal-clear 3D pointer-tilting portrait (`/portrait-full.png`).
+- **About & Philosophy (`StorySection.tsx`):** Prominent framed portrait (`/avatar.png`), rich 3-paragraph engineering narrative, 4 key metrics, and scroll-scrubbed 3D fanning engineering principle cards.
+- **Flagship Projects & Archive (`ProjectsShowcase.tsx`):** Scroll-scrubbed aperture iris reveals (`clip-path`), 3D specular hover tilt, live interactive stages (*Sentinel ATM*, *OmniSurv Forensics*, *DeskDeck*), screenshot carousels (*Neuro-Net*, *Kinestro*, *WiseUp*), and an expandable archive (*ReconNexus*, *LocalDrop*, *Serverless Thumbnail Generator*, *Zeno AI*, *NyaySarthi AI*, *Drishti AI*).
+- **Interactive Dual-OS Command Workbench (`ArsenalSection.tsx`):** Spring-animated Kali Linux ↔ Windows toggle, 16 clickable tools driving live typing telemetry and a real-time HTML5 Canvas signal oscilloscope, plus 4 capability pillars.
+- **Journey & Certifications (`CredentialsSection.tsx`):** Scroll-drawn jade-to-gold vertical timeline rail (SSPU B.Tech *In Progress*, IIT Patna Foundation *Completed*, Ex-Mesmerise Software Intern, Ex-Internshala Student Partner) + filterable 8 verified security certifications.
+- **Contact Vault (`ContactFinale.tsx`):** Scroll-expanding obsidian-emerald vault with the Shadow-Mapping Beacon emblem, kinetic character wave headline, magnetic CTA, and one-click Copy Email.
 
-## Sections
-
-1. **Hero** - full-screen video intro, name, focus areas, and sound control
-2. **About** - current experience, education, technical focus, certifications, and tools
-3. **Expertise** - AI security systems, Python/C++ development, ethical hacking, leadership, and interfaces
-4. **Projects** - NeuroNet, Kinestro, and WiseUp project cards with screenshots and links
-5. **Contact** - email, LinkedIn, GitHub, and location footer
-
-## Run locally
+## Run Locally & Deploy
 
 ```bash
 npm install
 npm run dev
 npm run build
-npm run preview
 ```
-
-The dev server usually runs at `http://localhost:5173`.
-
-## Project structure
-
-```text
-src/
-|-- App.tsx
-|-- main.tsx
-|-- index.css
-`-- components/
-    |-- HeroSection.tsx
-    |-- AboutSection.tsx
-    |-- ServicesSection.tsx
-    |-- ProjectsSection.tsx
-    |-- ContactSection.tsx
-    |-- ContactButton.tsx
-    |-- LiveProjectButton.tsx
-    |-- FadeIn.tsx
-    `-- AnimatedText.tsx
-```
-
-## Featured Projects
-
-| Project | Link | Focus |
-| --- | --- | --- |
-| NeuroNet | [neuronet-phi.vercel.app](https://neuronet-phi.vercel.app/) | AI cybersecurity toolkit, sandbox execution, threat intelligence |
-| Kinestro | [github.com/sujay-237/Kinestro](https://github.com/sujay-237/Kinestro) | Healthcare queue management, triage, live tokens, wait estimates |
-| WiseUp | [github.com/sujay-237/Wiseup](https://github.com/sujay-237/Wiseup) | AI finance guidance, OCR, budgeting, Hindi/English support |
-
-## Customization
-
-| Want to change | Open this file |
-| --- | --- |
-| Name, hero copy, nav links | `src/components/HeroSection.tsx` |
-| Bio and skills | `src/components/AboutSection.tsx` |
-| Expertise list | `src/components/ServicesSection.tsx` |
-| Projects and screenshots | `src/components/ProjectsSection.tsx` |
-| Contact links | `src/components/ContactSection.tsx` |
-| Page title and meta description | `index.html` |
-| Theme colors and global styles | `src/index.css` |
-
-## Deployment
-
-Push the repository to GitHub, import it into Vercel, and deploy. No environment variables are required.

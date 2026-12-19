@@ -1,32 +1,28 @@
-import Cursor from './components/Cursor';
-import ScrollProgress from './components/ScrollProgress';
-import Navigation from './components/Navigation';
-import HeroSection from './components/HeroSection';
-import AboutSection from './components/AboutSection';
-import ServicesSection from './components/ServicesSection';
-import ProjectsSection from './components/ProjectsSection';
-import CodeShowcase from './components/CodeShowcase';
-import StackSection from './components/StackSection';
-import CertificationsSection from './components/CertificationsSection';
-import ContactSection from './components/ContactSection';
+import AmbientFieldCanvas from './components/AmbientFieldCanvas';
+import FloatingDock from './components/FloatingDock';
+import HeroStage from './components/HeroStage';
+import KineticRibbon from './components/KineticRibbon';
+import StorySection from './components/StorySection';
+import ProjectsShowcase from './components/ProjectsShowcase';
+import ArsenalSection from './components/ArsenalSection';
+import CredentialsSection from './components/CredentialsSection';
+import ContactFinale from './components/ContactFinale';
 
 const App = () => {
   return (
-    <>
-      <Cursor />
-      <ScrollProgress />
-      <Navigation />
-      <main className="relative w-full bg-ink-950" style={{ overflowX: 'clip' }}>
-        <HeroSection />
-        <AboutSection />
-        <ServicesSection />
-        <ProjectsSection />
-        <CodeShowcase />
-        <StackSection />
-        <CertificationsSection />
-        <ContactSection />
+    <div className="relative min-h-screen bg-canvas text-ink">
+      <AmbientFieldCanvas />
+      <FloatingDock />
+      <main className="relative z-10 w-full">
+        <HeroStage />
+        <KineticRibbon />
+        <StorySection />
+        <ProjectsShowcase />
+        <ArsenalSection />
+        <CredentialsSection />
+        <ContactFinale />
       </main>
-    </>
+    </div>
   );
 };
 
